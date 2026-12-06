@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 87.279%;
+  width: 87.320%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 6.135%;
+  width: 6.115%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 3.140%;
+  width: 3.130%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 2.790%;
+  width: 2.781%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
-  width: 0.351%;
+  width: 0.349%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
-  width: 0.201%;
+  width: 0.200%;
 " class="progress-item"></span><span style="
   background-color: #f7931e; 
   width: 0.058%;
@@ -179,7 +179,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">87.28%</span>
+  <span class="percent">87.32%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -195,7 +195,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">6.13%</span>
+  <span class="percent">6.12%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -211,7 +211,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">3.14%</span>
+  <span class="percent">3.13%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -227,7 +227,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">2.79%</span>
+  <span class="percent">2.78%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
